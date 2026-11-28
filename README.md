@@ -82,7 +82,6 @@ An AI to predict whether online shopping customers will complete a purchase.
  
     
   ![Traffic]
-(https://github.com/BurakAhmet/cs50AI/assets/89780902/c8e6d940-d631-4a0e-9e97-7b97e7fd5be2)
   
 ---
 
